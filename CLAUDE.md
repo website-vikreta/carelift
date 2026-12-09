@@ -28,7 +28,7 @@ Modelled on keystonemedicalrentals.com (a lean lift-chair rental site) in scope 
 - **Liability form:** downloadable PDF linked in the footer (and on How it works). File: `public/downloads/carelift-liability-form.pdf` (placeholder until the client supplies the real one).
 - **Address:** not published on the website (client decision, Nov 2026). `SITE.address` is `null`; phone call or the contact form only, no street address, no map. If the client supplies one later, setting `SITE.address` brings back the footer/Contact display and the structured data automatically.
 - The phone number is a real New Jersey number (`+1 (848) 385-8415`); it lives only in `SITE` in `src/lib/site.ts`.
-- Do not invent reviews, statistics, credentials or delivery-speed claims. Only state what is true for CareLift.
+- Do not invent reviews, statistics, credentials or delivery-speed claims. Only state what is true for CareLift. One real testimonial is shown (`TESTIMONIAL` in `site.ts`, the owner relayed a real customer's words, Dec 2026); attributed generically ("A CareLift customer") since no name was given. Never add another "review" unless the client confirms it is a real customer's own words — no star ratings or review counts, since we cannot back those.
 
 ## Contact form (EmailJS)
 

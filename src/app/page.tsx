@@ -8,6 +8,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { Photo } from "@/components/Photo";
 import { Rentals } from "@/components/Rentals";
 import { Steps } from "@/components/Steps";
+import { Testimonial } from "@/components/Testimonial";
 
 export default function Home() {
   return (
@@ -76,6 +77,8 @@ export default function Home() {
           <Faq />
         </div>
       </section>
+
+      <Testimonial />
 
       <CtaBand />
     </>

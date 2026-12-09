@@ -67,6 +67,13 @@ export const FAQS: Faq[] = [
   { q: "Do you take insurance or Medicare?", a: "No. Private lift chair rentals only." },
 ];
 
+// A real customer's own words, relayed by the owner (Dec 2026); light typo fix only ("a great experience"),
+// wording otherwise unchanged. No name was given, so attributed generically rather than inventing one.
+export const TESTIMONIAL = {
+  quote: "I rented a recliner chair after my surgery with them. It was a great experience working with CareLift. Great customer service.",
+  attribution: "A CareLift customer",
+};
+
 // Shown on /about/. Photo supplied by the client.
 export const OWNER = {
   name: "Arvind Dhankhad",

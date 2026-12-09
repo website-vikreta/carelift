@@ -98,6 +98,9 @@ img { max-width: 100%; height: auto; display: block; }
 .owner img { width: 100%; max-width: 320px; aspect-ratio: 1; object-fit: cover; border-radius: 14px; background: #d9d9d6; }
 .owner-name { font: 500 1.1rem var(--head); color: #3a6b22; }
 .areas { display: grid; gap: 8px 32px; margin-top: 20px; }
+.testimonial { margin: 0; max-width: 56ch; padding-left: 20px; border-left: 3px solid var(--teal); }
+.testimonial p { font-size: 1.15rem; color: var(--ink); }
+.testimonial cite { display: block; margin-top: 12px; font: 500 1rem var(--head); font-style: normal; color: var(--muted); }
 
 /* lists, faq, forms */
 .list { padding-left: 1.2em; margin: 0 0 1em; } .list li { margin-bottom: .45em; }
